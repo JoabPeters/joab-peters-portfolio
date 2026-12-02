@@ -292,3 +292,10 @@
 /* 15% offer and live exchange-rate display */
 .discount-hanger{font-size:46px}.discount-hanger small{font-size:20px}
 .fx-rate-panel{display:flex;align-items:center;flex-wrap:wrap;gap:9px 14px;margin:18px 0 0;padding:13px 16px;border:1px solid rgba(110,150,255,.24);border-radius:12px;background:rgba(18,29,52,.72);color:#cbd7ef;font-size:12px}.fx-rate-panel strong{color:#8ce9b6;font-variant-numeric:tabular-nums}.fx-rate-panel small{color:#8e9db9;font-size:10px}.fx-live-dot{width:8px;height:8px;border-radius:50%;background:#55d99a;box-shadow:0 0 10px #55d99a;flex:none}@media(max-width:600px){.fx-rate-panel{align-items:flex-start;flex-direction:column;gap:5px}}
+
+
+/* Seasonal Christmas hat on the Joab Peters brand mark */
+.brand-mark{isolation:isolate}
+.brand-mark::before{content:"";position:absolute;z-index:3;top:-8px;right:1px;width:23px;height:19px;background:linear-gradient(145deg,#ff5967,#d9152c);clip-path:polygon(5% 100%,100% 100%,69% 0);transform:rotate(13deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.28));pointer-events:none}
+.brand-mark::after{content:"";position:absolute;z-index:4;top:-9px;right:0;width:8px;height:8px;border-radius:50%;background:#fff8f0;box-shadow:0 1px 3px rgba(0,0,0,.28);pointer-events:none}
+.brand-mark>span{z-index:5}
