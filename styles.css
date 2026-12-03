@@ -299,3 +299,6 @@
 .brand-mark::before{content:"";position:absolute;z-index:3;top:-8px;right:1px;width:23px;height:19px;background:linear-gradient(145deg,#ff5967,#d9152c);clip-path:polygon(5% 100%,100% 100%,69% 0);transform:rotate(13deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.28));pointer-events:none}
 .brand-mark::after{content:"";position:absolute;z-index:4;top:-9px;right:0;width:8px;height:8px;border-radius:50%;background:#fff8f0;box-shadow:0 1px 3px rgba(0,0,0,.28);pointer-events:none}
 .brand-mark>span{z-index:5}
+
+/* Refreshed Joab Peters Digital logo */
+.brand-logo{display:block;width:min(285px,34vw);height:auto;max-height:62px;object-fit:contain;object-position:left center}.footer-logo{display:block;width:220px;max-width:100%;height:auto;object-fit:contain;object-position:left center}.brand{min-width:0}.site-footer .footer-brand{align-items:center}@media(max-width:600px){.brand-logo{width:min(220px,58vw);max-height:52px}.footer-logo{width:190px}}
