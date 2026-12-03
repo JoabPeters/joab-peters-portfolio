@@ -302,3 +302,6 @@
 
 /* Refreshed Joab Peters Digital logo */
 .brand-logo{display:block;width:min(285px,34vw);height:auto;max-height:62px;object-fit:contain;object-position:left center}.footer-logo{display:block;width:220px;max-width:100%;height:auto;object-fit:contain;object-position:left center}.brand{min-width:0}.site-footer .footer-brand{align-items:center}@media(max-width:600px){.brand-logo{width:min(220px,58vw);max-height:52px}.footer-logo{width:190px}}
+
+/* Logo 2: light treatment for contrast on the dark portfolio */
+.brand-logo,.footer-logo{background:#fff;padding:7px 12px;border-radius:10px;box-shadow:0 5px 22px #0003}.brand-logo{width:min(285px,34vw);height:auto;max-height:68px;object-fit:contain;object-position:left center}.footer-logo{width:220px;max-width:100%;height:auto;object-fit:contain;object-position:left center}@media(max-width:600px){.brand-logo{width:min(220px,58vw);max-height:56px}.footer-logo{width:190px}}
