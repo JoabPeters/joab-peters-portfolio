@@ -74,7 +74,7 @@ const revealItems=document.querySelectorAll('.service-card,.price-card');if('Int
   const now=new Date();
   if(now<start||now>=end){promo.hidden=true;return;}
   promo.hidden=false;
-  if(now>=christmas){if(message)message.textContent='Merry Christmas! Thank you for supporting Joab Peters Digital.';if(promo.querySelector('.countdown-units'))promo.querySelector('.countdown-units').hidden=true;return;}
+  if(now>=christmas){if(message)message.textContent='Merry Christmas! Thank you for supporting Joab Peters Global.';if(promo.querySelector('.countdown-units'))promo.querySelector('.countdown-units').hidden=true;return;}
   const remaining=christmas-now;
   const d=Math.floor(remaining/86400000);
   const h=Math.floor((remaining%86400000)/3600000);
@@ -93,7 +93,7 @@ const revealItems=document.querySelectorAll('.service-card,.price-card');if('Int
 
 /* Live USD/NGN estimates: NGN prices remain the authoritative service prices. */
 (function(){
- const API='https://open.er-api.com/v6/latest/USD', KEY='jpDigitalUsdNgnRate', TIME='jpDigitalUsdNgnRateTime', INTERVAL=3600000;
+ const API='https://open.er-api.com/v6/latest/USD', KEY='jpGlobalUsdNgnRate', TIME='jpGlobalUsdNgnRateTime', INTERVAL=3600000;
  const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
  const getNums=t=>(t.match(/[0-9][0-9,]*/g)||[]).map(x=>Number(x.replace(/,/g,'')));
  function sourceFor(el){const prev=el.previousElementSibling;if(prev){const a=getNums(prev.textContent);if(a.length)return a;}const before=(el.parentElement.textContent||'').split(el.textContent)[0];const fallback=getNums(before);return fallback.length?fallback:[];}
