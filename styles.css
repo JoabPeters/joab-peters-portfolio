@@ -313,7 +313,7 @@
 .service-card,.price-card,.work-card{position:relative;isolation:isolate;overflow:hidden}
 .service-card::after,.price-card::after,.work-card::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;background:radial-gradient(260px circle at var(--pointer-x,50%) var(--pointer-y,50%),rgba(91,139,255,.15),transparent 68%);transition:opacity .25s ease}
 .service-card:hover::after,.price-card:hover::after,.work-card:hover::after{opacity:1}
-.service-card>* ,.price-card>* ,.work-card>*{position:relative;z-index:1}
+.service-card>* ,.price-card>* ,.work-card>*{z-index:1}
 .service-image{clip-path:inset(0 0 100% 0 round 8px);transition:clip-path .8s cubic-bezier(.2,.7,.2,1),transform .65s ease}
 .service-card.is-visible .service-image{clip-path:inset(0 0 0 0 round 8px)}
 .service-card:hover .service-image{transform:scale(1.025)}
